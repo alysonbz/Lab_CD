@@ -1,0 +1,77 @@
+{
+  "dataframe": "C:\\Users\\jorda\\AV2-LAB-CD\\questao4\\resultados\\features.csv",
+  "linhas": 1125,
+  "colunas_caracteristicas": 434,
+  "colunas_por_grupo": {
+    "hog": 324,
+    "tex": 38,
+    "cor": 37,
+    "grad": 16,
+    "forma": 14,
+    "tam": 5
+  },
+  "valores_nan": 0,
+  "mascaras_vazias": 0,
+  "clahe": false,
+  "mascaras": "C:\\Users\\jorda\\AV2-LAB-CD\\questao3\\mascaras_256",
+  "pares_correlacao_acima_0.95_sem_hog": 13,
+  "colunas_variancia_zero": [],
+  "pca_2_componentes_variancia_%": 36.202582508101386,
+  "top10_F": [
+    {
+      "caracteristica": "forma_hu1",
+      "F": 1253.7
+    },
+    {
+      "caracteristica": "tam_perimetro",
+      "F": 1016.6
+    },
+    {
+      "caracteristica": "forma_alongamento",
+      "F": 832.0
+    },
+    {
+      "caracteristica": "forma_aspecto_caixa",
+      "F": 620.5
+    },
+    {
+      "caracteristica": "forma_circularidade",
+      "F": 500.8
+    },
+    {
+      "caracteristica": "forma_excentricidade",
+      "F": 436.2
+    },
+    {
+      "caracteristica": "tam_eixo_maior",
+      "F": 406.4
+    },
+    {
+      "caracteristica": "forma_hu2",
+      "F": 326.3
+    },
+    {
+      "caracteristica": "tam_eixo_menor",
+      "F": 296.5
+    },
+    {
+      "caracteristica": "forma_solidez",
+      "F": 273.6
+    }
+  ],
+  "acuracia_preliminar_%": {
+    "referência (classe mais frequente)": 6.67,
+    "C1 cor": 76.33,
+    "C2 textura": 91.89,
+    "C3 forma (sem tamanho)": 86.11,
+    "C4 gradientes/bordas (grad_)": 74.67,
+    "C5 HOG": 94.11,
+    "C6 cor + textura": 95.22,
+    "C7 cor + textura + forma": 98.56,
+    "C8 cor + textura + forma + gradientes": 98.33,
+    "C9 C8 + tamanho": 98.67,
+    "C10 C8 + HOG": 99.33,
+    "C11 forma + tamanho": 86.56,
+    "C12 tamanho (só)": 76.11
+  }
+}

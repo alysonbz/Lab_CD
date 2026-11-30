@@ -1,0 +1,53 @@
+{
+  "C1 cor": [
+    "cor_"
+  ],
+  "C2 textura": [
+    "tex_"
+  ],
+  "C3 forma (sem tamanho)": [
+    "forma_"
+  ],
+  "C4 gradientes/bordas (grad_)": [
+    "grad_"
+  ],
+  "C5 HOG": [
+    "hog_"
+  ],
+  "C6 cor + textura": [
+    "cor_",
+    "tex_"
+  ],
+  "C7 cor + textura + forma": [
+    "cor_",
+    "tex_",
+    "forma_"
+  ],
+  "C8 cor + textura + forma + gradientes": [
+    "cor_",
+    "tex_",
+    "forma_",
+    "grad_"
+  ],
+  "C9 C8 + tamanho": [
+    "cor_",
+    "tex_",
+    "forma_",
+    "grad_",
+    "tam_"
+  ],
+  "C10 C8 + HOG": [
+    "cor_",
+    "tex_",
+    "forma_",
+    "grad_",
+    "hog_"
+  ],
+  "C11 forma + tamanho": [
+    "forma_",
+    "tam_"
+  ],
+  "C12 tamanho (só)": [
+    "tam_"
+  ]
+}

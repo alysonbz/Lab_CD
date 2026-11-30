@@ -1,0 +1,4 @@
+id_imagem,classe_real,classe_prevista,erro_em_outros_modelos
+l15nr028,15,11,"KNN, SVM (RBF), SVM + PCA (95%), Random Forest"
+l8nr046,8,6,"SVM + PCA (95%), Random Forest"
+l8nr064,8,1,"KNN, SVM (RBF), SVM + PCA (95%), Random Forest"

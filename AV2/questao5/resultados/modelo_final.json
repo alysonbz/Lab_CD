@@ -1,0 +1,14 @@
+{
+  "configuracao": "C8 C7 + gradientes",
+  "modelo": "Regressão logística",
+  "prefixos": [
+    "cor_",
+    "tex_",
+    "forma_",
+    "grad_"
+  ],
+  "melhores_params": {
+    "clf__C": 10
+  },
+  "seed": 42
+}

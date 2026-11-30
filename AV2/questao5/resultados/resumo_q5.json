@@ -1,0 +1,66 @@
+{
+  "treino": 900,
+  "teste": 225,
+  "referencia_classe_mais_frequente": {
+    "cv_acuracia": 0.06666666666666667,
+    "cv_f1_macro": 0.008333333333333333,
+    "teste_acuracia": 0.06666666666666667,
+    "teste_f1_macro": 0.008333333333333333,
+    "classe_mais_frequente": "1"
+  },
+  "escolha_final": {
+    "modelo": "Regressão logística",
+    "configuracao": "C8 C7 + gradientes",
+    "n_caracteristicas": 105,
+    "cv_f1_macro": 0.9877565217391305,
+    "cv_f1_desvio": 0.0073830951854867675,
+    "melhores_params": {
+      "clf__C": 10
+    }
+  },
+  "teste_final": {
+    "acuracia": 0.9866666666666667,
+    "f1_macro": 0.9864876317601569,
+    "erros": 3,
+    "ic95_acuracia": [
+      0.9688888888888889,
+      1.0
+    ],
+    "ic95_f1_macro": [
+      0.9687934970507726,
+      1.0
+    ]
+  },
+  "classes_com_menor_f1": [
+    {
+      "classe": "8",
+      "f1": 0.929
+    },
+    {
+      "classe": "15",
+      "f1": 0.966
+    },
+    {
+      "classe": "6",
+      "f1": 0.968
+    }
+  ],
+  "pares_mais_confundidos": [
+    {
+      "classe_real": "15",
+      "classe_prevista": "11",
+      "n": 1
+    },
+    {
+      "classe_real": "8",
+      "classe_prevista": "1",
+      "n": 1
+    },
+    {
+      "classe_real": "8",
+      "classe_prevista": "6",
+      "n": 1
+    }
+  ],
+  "tempo_s": 144
+}
