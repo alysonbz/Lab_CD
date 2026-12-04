@@ -1,0 +1,8 @@
+numpy
+pandas
+matplotlib
+Pillow
+opencv-python
+scikit-learn
+scikit-image
+tabulate
